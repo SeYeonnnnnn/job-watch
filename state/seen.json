@@ -609,8 +609,8 @@
     "posted": "",
     "deadline": "",
     "extra": {
-      "snapshot": "8c7fb9bb4be0",
-      "text_length": 7851
+      "snapshot": "6e113675435a",
+      "text_length": 7849
     },
     "id": "503c35809ab7119c",
     "tier": 2,
@@ -619,8 +619,8 @@
     "reason": "감시 페이지 내용이 바뀜",
     "first_seen": "2026-08-25",
     "last_seen": "2026-12-05",
-    "snapshot": "8c7fb9bb4be0",
-    "is_new": false
+    "snapshot": "6e113675435a",
+    "is_new": true
   },
   "11a2ea8ac51c50be": {
     "org": "카카오뱅크",
@@ -6384,5 +6384,49 @@
     "last_seen": "2026-12-05",
     "snapshot": null,
     "is_new": false
+  },
+  "3f527f7673417cc2": {
+    "org": "NICE그룹",
+    "title": "[NICE디앤비] 기업평가 심사역 (경력 2년 이상) NICE디앤비 NICE디앤비 평가 기업평가 심사역 경력 2년 이상 정규직 NICE 2026. 12. 08, 14:59까지 D -2",
+    "url": "https://nice.career.greetinghr.com/ko/o/246077",
+    "source": "nice_group",
+    "group": "신용평가사",
+    "posted": "",
+    "deadline": "",
+    "extra": {},
+    "id": "3f527f7673417cc2",
+    "tier": 3,
+    "score": 6,
+    "hits": [
+      "심사",
+      "정규직"
+    ],
+    "reason": "NICE그룹 · 희망직무 키워드 심사",
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "snapshot": null,
+    "is_new": true
+  },
+  "4f4f4917b7906d54": {
+    "org": "NICE그룹",
+    "title": "[NICE인베스팅] 2027년 신규 인력 채용(경력) NICE인베스팅 사업ㆍ기획 데이터서비스운영(금융데이터 분석 및 서비스운영) 외 경력 5년 이상 외 정규직 NICE인베스팅 2027. 03. 31, 14:59까지 D -115",
+    "url": "https://nice.career.greetinghr.com/ko/o/244989",
+    "source": "nice_group",
+    "group": "신용평가사",
+    "posted": "",
+    "deadline": "",
+    "extra": {},
+    "id": "4f4f4917b7906d54",
+    "tier": 3,
+    "score": 6,
+    "hits": [
+      "데이터",
+      "정규직"
+    ],
+    "reason": "NICE그룹 · 희망직무 키워드 데이터",
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "snapshot": null,
+    "is_new": true
   }
 }
