@@ -8,7 +8,7 @@
     "posted": "20260814",
     "deadline": "",
     "extra": {
-      "meta": "87 김도영 2026.08.14 사전공고 16527",
+      "meta": "87 김도영 2026.08.14 사전공고 16550",
       "status": "사전공고",
       "post_id": "5054726"
     },
@@ -35,7 +35,7 @@
     "posted": "20260316",
     "deadline": "",
     "extra": {
-      "meta": "81 김도영 2026.03.16 사전공고 15948",
+      "meta": "81 김도영 2026.03.16 사전공고 15955",
       "status": "사전공고",
       "post_id": "4383792"
     },
@@ -609,8 +609,8 @@
     "posted": "",
     "deadline": "",
     "extra": {
-      "snapshot": "903d3365304e",
-      "text_length": 8347
+      "snapshot": "1e95fb65a747",
+      "text_length": 8417
     },
     "id": "503c35809ab7119c",
     "tier": 2,
@@ -619,7 +619,7 @@
     "reason": "감시 페이지 내용이 바뀜",
     "first_seen": "2026-08-25",
     "last_seen": "2026-12-10",
-    "snapshot": "903d3365304e",
+    "snapshot": "1e95fb65a747",
     "is_new": true
   },
   "11a2ea8ac51c50be": {
@@ -653,8 +653,8 @@
     "posted": "",
     "deadline": "",
     "extra": {
-      "snapshot": "47f8e838d596",
-      "text_length": 8081
+      "snapshot": "5faf01671b43",
+      "text_length": 8057
     },
     "id": "6c8a7abaf49da887",
     "tier": 2,
@@ -663,8 +663,8 @@
     "reason": "감시 페이지 내용이 바뀜",
     "first_seen": "2026-08-25",
     "last_seen": "2026-12-10",
-    "snapshot": "47f8e838d596",
-    "is_new": false
+    "snapshot": "5faf01671b43",
+    "is_new": true
   },
   "0010d80e42745f27": {
     "org": "하나은행",
@@ -1507,7 +1507,7 @@
     "posted": "20260902",
     "deadline": "",
     "extra": {
-      "meta": "88 김도영 2026.09.02 진행중 40752",
+      "meta": "88 김도영 2026.09.02 진행중 41078",
       "status": "진행중",
       "post_id": "5137098"
     },
@@ -3438,7 +3438,7 @@
     "posted": "20261019",
     "deadline": "",
     "extra": {
-      "meta": "89 한수정 2026.10.19 진행중 1794",
+      "meta": "89 한수정 2026.10.19 진행중 1813",
       "status": "진행중",
       "post_id": "5317849"
     },
@@ -5685,7 +5685,7 @@
     "posted": "20261120",
     "deadline": "",
     "extra": {
-      "meta": "90 이충훈 2026.11.20 진행중 448",
+      "meta": "90 이충훈 2026.11.20 진행중 468",
       "status": "진행중",
       "post_id": "5448756"
     },
@@ -6556,6 +6556,28 @@
       "정규직"
     ],
     "reason": "NICE그룹 · 희망직무 키워드 데이터",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "snapshot": null,
+    "is_new": false
+  },
+  "69f5f472ec0e9acf": {
+    "org": "NICE그룹",
+    "title": "[NICE정보통신] 지급결제운영(정산) 정규직 채용(신입/경력) NICE정보통신 경력 1~5년 외 정규직 NICE정보통신 문래",
+    "url": "https://nice.career.greetinghr.com/ko/o/248031",
+    "source": "nice_group",
+    "group": "신용평가사",
+    "posted": "",
+    "deadline": "",
+    "extra": {},
+    "id": "69f5f472ec0e9acf",
+    "tier": 2,
+    "score": 5,
+    "hits": [
+      "신입",
+      "정규직"
+    ],
+    "reason": "NICE그룹 공채 공고 (신입)",
     "first_seen": "2026-12-10",
     "last_seen": "2026-12-10",
     "snapshot": null,
