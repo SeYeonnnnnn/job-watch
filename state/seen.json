@@ -8,7 +8,7 @@
     "posted": "20260814",
     "deadline": "",
     "extra": {
-      "meta": "87 김도영 2026.08.14 사전공고 16585",
+      "meta": "87 김도영 2026.08.14 사전공고 16591",
       "status": "사전공고",
       "post_id": "5054726"
     },
@@ -609,8 +609,8 @@
     "posted": "",
     "deadline": "",
     "extra": {
-      "snapshot": "4233220a77da",
-      "text_length": 8775
+      "snapshot": "68ffce411d0a",
+      "text_length": 8844
     },
     "id": "503c35809ab7119c",
     "tier": 2,
@@ -619,7 +619,7 @@
     "reason": "감시 페이지 내용이 바뀜",
     "first_seen": "2026-08-25",
     "last_seen": "2026-12-11",
-    "snapshot": "4233220a77da",
+    "snapshot": "68ffce411d0a",
     "is_new": true
   },
   "11a2ea8ac51c50be": {
@@ -653,8 +653,8 @@
     "posted": "",
     "deadline": "",
     "extra": {
-      "snapshot": "aa3537a5b6e3",
-      "text_length": 8011
+      "snapshot": "3049c4998485",
+      "text_length": 8118
     },
     "id": "6c8a7abaf49da887",
     "tier": 2,
@@ -663,7 +663,7 @@
     "reason": "감시 페이지 내용이 바뀜",
     "first_seen": "2026-08-25",
     "last_seen": "2026-12-11",
-    "snapshot": "aa3537a5b6e3",
+    "snapshot": "3049c4998485",
     "is_new": true
   },
   "0010d80e42745f27": {
@@ -1507,7 +1507,7 @@
     "posted": "20260902",
     "deadline": "",
     "extra": {
-      "meta": "88 김도영 2026.09.02 진행중 41188",
+      "meta": "88 김도영 2026.09.02 진행중 41287",
       "status": "진행중",
       "post_id": "5137098"
     },
@@ -3438,7 +3438,7 @@
     "posted": "20261019",
     "deadline": "",
     "extra": {
-      "meta": "89 한수정 2026.10.19 진행중 1827",
+      "meta": "89 한수정 2026.10.19 진행중 1862",
       "status": "진행중",
       "post_id": "5317849"
     },
@@ -5685,7 +5685,7 @@
     "posted": "20261120",
     "deadline": "",
     "extra": {
-      "meta": "90 이충훈 2026.11.20 진행중 480",
+      "meta": "90 이충훈 2026.11.20 진행중 489",
       "status": "진행중",
       "post_id": "5448756"
     },
@@ -6593,6 +6593,28 @@
     "deadline": "",
     "extra": {},
     "id": "ac81e7de762df9ea",
+    "tier": 3,
+    "score": 6,
+    "hits": [
+      "데이터",
+      "정규직"
+    ],
+    "reason": "NICE그룹 · 희망직무 키워드 데이터",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "snapshot": null,
+    "is_new": false
+  },
+  "17e0d72559ffae7c": {
+    "org": "NICE그룹",
+    "title": "[NICE인베스팅] 공인회계사(CPA) / 재무 및 투자지표 데이터&콘텐츠 기획·운영·관리 담당(정규직) NICE인베스팅 사업ㆍ기획 공인회계사 / 대체투자상품평가 경력 1년 이상 정규직 NICE인베스팅 2027. 03. 31, 14:59까지 D -110",
+    "url": "https://nice.career.greetinghr.com/ko/o/248198",
+    "source": "nice_group",
+    "group": "신용평가사",
+    "posted": "",
+    "deadline": "",
+    "extra": {},
+    "id": "17e0d72559ffae7c",
     "tier": 3,
     "score": 6,
     "hits": [
