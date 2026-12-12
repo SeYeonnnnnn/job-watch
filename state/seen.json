@@ -8,7 +8,7 @@
     "posted": "20260814",
     "deadline": "",
     "extra": {
-      "meta": "87 김도영 2026.08.14 사전공고 16602",
+      "meta": "87 김도영 2026.08.14 사전공고 16614",
       "status": "사전공고",
       "post_id": "5054726"
     },
@@ -620,7 +620,7 @@
     "first_seen": "2026-08-25",
     "last_seen": "2026-12-12",
     "snapshot": "c7af0e3cbc66",
-    "is_new": true
+    "is_new": false
   },
   "11a2ea8ac51c50be": {
     "org": "카카오뱅크",
@@ -1507,7 +1507,7 @@
     "posted": "20260902",
     "deadline": "",
     "extra": {
-      "meta": "88 김도영 2026.09.02 진행중 41337",
+      "meta": "88 김도영 2026.09.02 진행중 41388",
       "status": "진행중",
       "post_id": "5137098"
     },
@@ -3438,7 +3438,7 @@
     "posted": "20261019",
     "deadline": "",
     "extra": {
-      "meta": "89 한수정 2026.10.19 진행중 1875",
+      "meta": "89 한수정 2026.10.19 진행중 1886",
       "status": "진행중",
       "post_id": "5317849"
     },
@@ -5685,7 +5685,7 @@
     "posted": "20261120",
     "deadline": "",
     "extra": {
-      "meta": "90 이충훈 2026.11.20 진행중 493",
+      "meta": "90 이충훈 2026.11.20 진행중 495",
       "status": "진행중",
       "post_id": "5448756"
     },
@@ -6647,7 +6647,7 @@
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-12",
     "snapshot": null,
-    "is_new": true
+    "is_new": false
   },
   "6b86f69905d6c18b": {
     "org": "NICE그룹",
@@ -6669,6 +6669,6 @@
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-12",
     "snapshot": null,
-    "is_new": true
+    "is_new": false
   }
 }
