@@ -8,7 +8,7 @@
     "posted": "20260814",
     "deadline": "",
     "extra": {
-      "meta": "87 김도영 2026.08.14 사전공고 16683",
+      "meta": "87 김도영 2026.08.14 사전공고 16700",
       "status": "사전공고",
       "post_id": "5054726"
     },
@@ -35,7 +35,7 @@
     "posted": "20260316",
     "deadline": "",
     "extra": {
-      "meta": "81 김도영 2026.03.16 사전공고 15969",
+      "meta": "81 김도영 2026.03.16 사전공고 15970",
       "status": "사전공고",
       "post_id": "4383792"
     },
@@ -609,8 +609,8 @@
     "posted": "",
     "deadline": "",
     "extra": {
-      "snapshot": "2158d5d5d087",
-      "text_length": 8510
+      "snapshot": "0c5ab4fad790",
+      "text_length": 8498
     },
     "id": "503c35809ab7119c",
     "tier": 2,
@@ -619,7 +619,7 @@
     "reason": "감시 페이지 내용이 바뀜",
     "first_seen": "2026-08-25",
     "last_seen": "2026-12-14",
-    "snapshot": "2158d5d5d087",
+    "snapshot": "0c5ab4fad790",
     "is_new": true
   },
   "11a2ea8ac51c50be": {
@@ -653,8 +653,8 @@
     "posted": "",
     "deadline": "",
     "extra": {
-      "snapshot": "3049c4998485",
-      "text_length": 8118
+      "snapshot": "a478523338be",
+      "text_length": 8121
     },
     "id": "6c8a7abaf49da887",
     "tier": 2,
@@ -663,8 +663,8 @@
     "reason": "감시 페이지 내용이 바뀜",
     "first_seen": "2026-08-25",
     "last_seen": "2026-12-14",
-    "snapshot": "3049c4998485",
-    "is_new": false
+    "snapshot": "a478523338be",
+    "is_new": true
   },
   "0010d80e42745f27": {
     "org": "하나은행",
@@ -1507,7 +1507,7 @@
     "posted": "20260902",
     "deadline": "",
     "extra": {
-      "meta": "88 김도영 2026.09.02 진행중 41593",
+      "meta": "88 김도영 2026.09.02 진행중 41718",
       "status": "진행중",
       "post_id": "5137098"
     },
@@ -3438,7 +3438,7 @@
     "posted": "20261019",
     "deadline": "",
     "extra": {
-      "meta": "89 한수정 2026.10.19 진행중 1911",
+      "meta": "89 한수정 2026.10.19 진행중 1936",
       "status": "진행중",
       "post_id": "5317849"
     },
@@ -5685,7 +5685,7 @@
     "posted": "20261120",
     "deadline": "",
     "extra": {
-      "meta": "90 이충훈 2026.11.20 진행중 511",
+      "meta": "90 이충훈 2026.11.20 진행중 520",
       "status": "진행중",
       "post_id": "5448756"
     },
@@ -6735,7 +6735,7 @@
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-14",
     "snapshot": null,
-    "is_new": true
+    "is_new": false
   },
   "737e78a6a7a7edc8": {
     "org": "NICE그룹",
@@ -6757,6 +6757,6 @@
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-14",
     "snapshot": null,
-    "is_new": true
+    "is_new": false
   }
 }
