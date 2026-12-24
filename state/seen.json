@@ -8,7 +8,7 @@
     "posted": "20260814",
     "deadline": "",
     "extra": {
-      "meta": "87 김도영 2026.08.14 사전공고 17157",
+      "meta": "87 김도영 2026.08.14 사전공고 17175",
       "status": "사전공고",
       "post_id": "5054726"
     },
@@ -35,7 +35,7 @@
     "posted": "20260316",
     "deadline": "",
     "extra": {
-      "meta": "81 김도영 2026.03.16 사전공고 16014",
+      "meta": "81 김도영 2026.03.16 사전공고 16017",
       "status": "사전공고",
       "post_id": "4383792"
     },
@@ -653,8 +653,8 @@
     "posted": "",
     "deadline": "",
     "extra": {
-      "snapshot": "186b660959ae",
-      "text_length": 7991
+      "snapshot": "dc787a493a33",
+      "text_length": 8099
     },
     "id": "6c8a7abaf49da887",
     "tier": 2,
@@ -663,8 +663,8 @@
     "reason": "감시 페이지 내용이 바뀜",
     "first_seen": "2026-08-25",
     "last_seen": "2026-12-24",
-    "snapshot": "186b660959ae",
-    "is_new": false
+    "snapshot": "dc787a493a33",
+    "is_new": true
   },
   "0010d80e42745f27": {
     "org": "하나은행",
@@ -1507,7 +1507,7 @@
     "posted": "20260902",
     "deadline": "",
     "extra": {
-      "meta": "88 김도영 2026.09.02 진행중 42951",
+      "meta": "88 김도영 2026.09.02 진행중 43022",
       "status": "진행중",
       "post_id": "5137098"
     },
@@ -3438,7 +3438,7 @@
     "posted": "20261019",
     "deadline": "",
     "extra": {
-      "meta": "89 한수정 2026.10.19 진행중 2152",
+      "meta": "89 한수정 2026.10.19 진행중 2169",
       "status": "진행중",
       "post_id": "5317849"
     },
@@ -5685,7 +5685,7 @@
     "posted": "20261120",
     "deadline": "",
     "extra": {
-      "meta": "90 이충훈 2026.11.20 진행중 677",
+      "meta": "90 이충훈 2026.11.20 진행중 693",
       "status": "진행중",
       "post_id": "5448756"
     },
@@ -7198,5 +7198,49 @@
     "last_seen": "2026-12-24",
     "snapshot": null,
     "is_new": false
+  },
+  "ccbe13623f1ab4de": {
+    "org": "NICE그룹",
+    "title": "[NICE인베스팅] 공인회계사(CPA) / 재무 및 투자지표 데이터&콘텐츠 기획·운영·관리 담당(정규직) NICE인베스팅 사업ㆍ기획 공인회계사 / 대체투자상품평가 경력 1년 이상 정규직 NICE인베스팅 2027. 03. 31, 14:59까지 D -96",
+    "url": "https://nice.career.greetinghr.com/ko/o/248198",
+    "source": "nice_group",
+    "group": "신용평가사",
+    "posted": "",
+    "deadline": "",
+    "extra": {},
+    "id": "ccbe13623f1ab4de",
+    "tier": 3,
+    "score": 6,
+    "hits": [
+      "데이터",
+      "정규직"
+    ],
+    "reason": "NICE그룹 · 희망직무 키워드 데이터",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "snapshot": null,
+    "is_new": true
+  },
+  "8c8c00cfbb7626c1": {
+    "org": "NICE그룹",
+    "title": "[NICE인베스팅] 2027년 신규 인력 채용(경력) NICE인베스팅 사업ㆍ기획 데이터서비스운영(금융데이터 분석 및 서비스운영) 외 경력 5년 이상 외 정규직 NICE인베스팅 2027. 03. 31, 14:59까지 D -96",
+    "url": "https://nice.career.greetinghr.com/ko/o/244989",
+    "source": "nice_group",
+    "group": "신용평가사",
+    "posted": "",
+    "deadline": "",
+    "extra": {},
+    "id": "8c8c00cfbb7626c1",
+    "tier": 3,
+    "score": 6,
+    "hits": [
+      "데이터",
+      "정규직"
+    ],
+    "reason": "NICE그룹 · 희망직무 키워드 데이터",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "snapshot": null,
+    "is_new": true
   }
 }
