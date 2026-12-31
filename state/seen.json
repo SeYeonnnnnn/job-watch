@@ -8,7 +8,7 @@
     "posted": "20260814",
     "deadline": "",
     "extra": {
-      "meta": "87 김도영 2026.08.14 사전공고 17462",
+      "meta": "87 김도영 2026.08.14 사전공고 17491",
       "status": "사전공고",
       "post_id": "5054726"
     },
@@ -22,7 +22,7 @@
     ],
     "reason": "신용보증기금 공채 공고 (신입직원, 신입직)",
     "first_seen": "2026-08-25",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "snapshot": null,
     "is_new": false
   },
@@ -506,7 +506,7 @@
     "hits": [],
     "reason": "기술보증기금 공고 (직무 키워드 미검출 — 부문 개편 가능성)",
     "first_seen": "2026-08-25",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "snapshot": "e3e2e9847552",
     "is_new": false
   },
@@ -527,7 +527,7 @@
     "hits": [],
     "reason": "신용보증기금 공고 (직무 키워드 미검출 — 부문 개편 가능성)",
     "first_seen": "2026-08-25",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "snapshot": null,
     "is_new": false
   },
@@ -574,7 +574,7 @@
     ],
     "reason": "우리은행 공채 공채 공고 (공채)",
     "first_seen": "2026-08-25",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "snapshot": "da39a3ee5e6b",
     "is_new": false
   },
@@ -596,7 +596,7 @@
     "hits": [],
     "reason": "감시 페이지 내용이 바뀜",
     "first_seen": "2026-08-25",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "snapshot": "fefabca89143",
     "is_new": false
   },
@@ -618,9 +618,9 @@
     "hits": [],
     "reason": "감시 페이지 내용이 바뀜",
     "first_seen": "2026-08-25",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "snapshot": "34468c02babe",
-    "is_new": true
+    "is_new": false
   },
   "11a2ea8ac51c50be": {
     "org": "카카오뱅크",
@@ -640,7 +640,7 @@
     "hits": [],
     "reason": "감시 페이지 내용이 바뀜",
     "first_seen": "2026-08-25",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "snapshot": "bd3013d84cf0",
     "is_new": false
   },
@@ -662,7 +662,7 @@
     "hits": [],
     "reason": "감시 페이지 내용이 바뀜",
     "first_seen": "2026-08-25",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "snapshot": "570ba60c3fb7",
     "is_new": false
   },
@@ -684,7 +684,7 @@
     "hits": [],
     "reason": "감시 페이지 내용이 바뀜",
     "first_seen": "2026-08-25",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "snapshot": "ce2de6c4c1ec",
     "is_new": false
   },
@@ -706,7 +706,7 @@
     "hits": [],
     "reason": "recruiter.co.kr 계열 — robots 확인 필요, 직접 확인 권장",
     "first_seen": "2026-08-25",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "snapshot": null,
     "is_new": false
   },
@@ -752,7 +752,7 @@
     "hits": [],
     "reason": "봇 차단 — 계열사 필터에서 삼성카드 확인",
     "first_seen": "2026-08-25",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "snapshot": null,
     "is_new": false
   },
@@ -774,7 +774,7 @@
     "hits": [],
     "reason": "공고 목록이 JS 렌더 — 페이지에서 직접 확인",
     "first_seen": "2026-08-25",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "snapshot": null,
     "is_new": false
   },
@@ -796,7 +796,7 @@
     "hits": [],
     "reason": "robots.txt 로 크롤링 금지 — 직접 확인 또는 자소설닷컴 알림 사용",
     "first_seen": "2026-08-25",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "snapshot": null,
     "is_new": false
   },
@@ -818,7 +818,7 @@
     "hits": [],
     "reason": "recruiter.co.kr 계열 — robots 확인 필요, 직접 확인 권장",
     "first_seen": "2026-08-25",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "snapshot": null,
     "is_new": false
   },
@@ -885,7 +885,7 @@
     "hits": [],
     "reason": "봇 차단(403) — 정기채용 일정은 직접 확인",
     "first_seen": "2026-08-25",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "snapshot": null,
     "is_new": false
   },
@@ -1182,7 +1182,7 @@
     ],
     "reason": "KDB산업은행 공채 공고 (신입행원, 신입)",
     "first_seen": "2026-08-30",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "snapshot": null,
     "is_new": false
   },
@@ -1207,7 +1207,7 @@
     ],
     "reason": "KDB산업은행 공채 공고 (신입행원, 신입)",
     "first_seen": "2026-08-30",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "snapshot": null,
     "is_new": false
   },
@@ -3064,7 +3064,7 @@
     ],
     "reason": "NICE그룹 공채 공고 (신입)",
     "first_seen": "2026-09-18",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "snapshot": null,
     "is_new": false
   },
@@ -5339,7 +5339,7 @@
     ],
     "reason": "NICE그룹 · 희망직무 키워드 리스크, 리스크관리",
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "snapshot": null,
     "is_new": false
   },
@@ -6579,7 +6579,7 @@
     ],
     "reason": "NICE그룹 공채 공고 (신입)",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "snapshot": null,
     "is_new": false
   },
@@ -7481,9 +7481,9 @@
     ],
     "reason": "NICE그룹 · 희망직무 키워드 데이터",
     "first_seen": "2026-12-30",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "snapshot": null,
-    "is_new": true
+    "is_new": false
   },
   "25fbf00881898c3c": {
     "org": "NICE그룹",
@@ -7503,7 +7503,57 @@
     ],
     "reason": "NICE그룹 · 희망직무 키워드 데이터",
     "first_seen": "2026-12-30",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
+    "snapshot": null,
+    "is_new": false
+  },
+  "ffd2fc3f03fb275b": {
+    "org": "신용보증기금",
+    "title": "N 2027년도 신입직원 채용 필기전형 시험범위 사전공개",
+    "url": "https://www.kodit.or.kr/kodit/na/ntt/selectNttInfo.do?mi=2518&bbsId=407&nttSn=5518616",
+    "source": "kodit",
+    "group": "보증기관",
+    "posted": "20261231",
+    "deadline": "",
+    "extra": {
+      "meta": "92 이충훈 2026.12.31 사전공고 120",
+      "status": "사전공고",
+      "post_id": "5518616"
+    },
+    "id": "ffd2fc3f03fb275b",
+    "tier": 3,
+    "score": 11,
+    "hits": [
+      "신입직원",
+      "신입직",
+      "신입"
+    ],
+    "reason": "신용보증기금 공채 공고 (신입직원, 신입직)",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "snapshot": null,
+    "is_new": true
+  },
+  "303ff2de339e1f5c": {
+    "org": "신용보증기금",
+    "title": "N 2027년도 연간 채용계획 사전공개",
+    "url": "https://www.kodit.or.kr/kodit/na/ntt/selectNttInfo.do?mi=2518&bbsId=407&nttSn=5518614",
+    "source": "kodit",
+    "group": "보증기관",
+    "posted": "20261231",
+    "deadline": "",
+    "extra": {
+      "meta": "91 이충훈 2026.12.31 사전공고 232",
+      "status": "사전공고",
+      "post_id": "5518614"
+    },
+    "id": "303ff2de339e1f5c",
+    "tier": 2,
+    "score": 5,
+    "hits": [],
+    "reason": "신용보증기금 공고 (직무 키워드 미검출 — 부문 개편 가능성)",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
     "snapshot": null,
     "is_new": true
   }
